@@ -282,4 +282,4 @@ with tab_acct:
 st.divider()
 st.caption("⚠️ Futures trading with leverage can lose more than you expect. AI signals are "
            "informational only. Test in demo mode first and always use a stop loss.")
-this is python code run it as a url web and it should work
+
